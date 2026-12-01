@@ -32,7 +32,7 @@ npm run preview
 
 ## GitHub Pages
 
-`vite.config.js` toma automáticamente el nombre del repositorio desde `GITHUB_REPOSITORY` en GitHub Actions y configura `base` como `/<nombre-del-repositorio>/`. Por ejemplo, para `mi-organizacion/optimar`, la base es `/optimar/`. Para un sitio de usuario u organización publicado en la raíz (`<usuario>.github.io`), define `VITE_BASE_PATH=/` en el entorno de compilación. En una compilación local de un proyecto llamado `optimar`, se puede probar con `VITE_BASE_PATH=/optimar/ npm run build`.
+El workflow de GitHub Actions compila con `VITE_BASE_PATH=/optimar/`, comprueba que el HTML compilado referencia los archivos CSS y JavaScript bajo esa ruta, y publica `dist` mediante GitHub Pages. La fuente de publicación de Pages debe estar configurada como **GitHub Actions**, no como una rama/carpeta del repositorio. `vite.config.js` también detecta `GITHUB_REPOSITORY` si no se define `VITE_BASE_PATH`; para compilar localmente con la misma ruta, ejecuta `VITE_BASE_PATH=/optimar/ npm run build`.
 
 ## Extractor PDF
 
