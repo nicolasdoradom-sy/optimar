@@ -46,6 +46,18 @@ Para la revisión manual del extractor, ejecuta `npm run dev`, abre `#extractor`
 
 El apartado `#enlaces` muestra el texto aprobado sin campos de edición y, debajo, la imagen `image.png`. **Copiar imagen** envía esa imagen al portapapeles del navegador. El enlace se pega directamente en el programa de correo donde corresponda. Este apartado no edita ni exporta archivos.
 
+## Correo de preinspección DIAN
+
+En `#preinspeccion` aparece el texto del aviso y, al lado, las direcciones para DIAN y Logitrading. Cada botón copia solo su contenido para pegarlo donde corresponda.
+
+## Retiros de zona franca
+
+En `#zona-franca` aparece el texto del correo y un botón para copiarlo y pegarlo en tu programa de correo.
+
+## Solicitud de retiro de mercancía
+
+En `#retiro-mercancia` puedes elegir entre las dos versiones del correo y copiar cada una por separado.
+
 ## Documentos de prueba y privacidad
 
 Los patrones `tests/samples/` y `*.pdf` están ignorados junto con `node_modules/` y `dist/`. Antes de añadir muestras reales, confirma que Git las ignora:

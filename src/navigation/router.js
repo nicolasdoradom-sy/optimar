@@ -4,7 +4,6 @@ export const routes = [
   { id: 'preinspeccion', title: 'Correo de preinspección DIAN' },
   { id: 'zona-franca', title: 'Retiros de zona franca' },
   { id: 'retiro-mercancia', title: 'Solicitud de retiro de mercancía' },
-  { id: 'historial', title: 'Historial de operaciones' },
 ];
 
 export function routeFromHash(hash) {
