@@ -13,9 +13,9 @@ De manera respetuosa nos permitimos dar aviso de la realización de la inspecci�
 
 Lo anterior para su conocimiento y demás fines que estime pertinentes,
 
-LEIDY PAOLA ROA GUACHETA
+DANIEL HUMBERTO GALLEGO VALENCIA
 
-CEDULA: N° 1.032.368.216
+CEDULA: N° 1.002.643.224
 
 REPRESENTANTE ADUANERO
 
